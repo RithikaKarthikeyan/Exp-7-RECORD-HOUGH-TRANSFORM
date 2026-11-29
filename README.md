@@ -89,7 +89,6 @@ for line in lines:
 plt.imshow(cv2.cvtColor(image, cv2.COLOR_BGR2RGB))  # Image with lines drawn
 plt.title("Result of Hough Transform")
 plt.axis('off')
-
 ```
 ### Output:
 1. Input Image:
