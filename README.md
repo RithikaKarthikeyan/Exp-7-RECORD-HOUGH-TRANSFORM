@@ -47,6 +47,7 @@ Use a for loop to extract the coordinates (x1, y1, x2, y2) of each detected line
 Display the input image, grayscale image, Canny edge detection output, and final Hough Transform result using Matplotlib.
 
 ### Program:
+
 ```
 import cv2
 import numpy as np
@@ -89,6 +90,7 @@ for line in lines:
 plt.imshow(cv2.cvtColor(image, cv2.COLOR_BGR2RGB))  # Image with lines drawn
 plt.title("Result of Hough Transform")
 plt.axis('off')
+
 ```
 ### Output:
 1. Input Image:
