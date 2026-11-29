@@ -48,7 +48,7 @@ Display the input image, grayscale image, Canny edge detection output, and final
 
 ### Program:
 
-```
+```python 
 import cv2
 import numpy as np
 import matplotlib.pyplot as plt
