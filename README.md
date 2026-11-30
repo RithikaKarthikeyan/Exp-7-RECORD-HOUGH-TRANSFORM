@@ -48,7 +48,11 @@ Display the input image, grayscale image, Canny edge detection output, and final
 
 ### Program:
 
-```python 
+```python
+# Exp-7 - Hough Transform
+### Designed By : RITHIKA K
+### Register No : 212225040343
+
 import cv2
 import numpy as np
 import matplotlib.pyplot as plt
